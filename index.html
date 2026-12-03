@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная работа №1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        Якушев Михаил Сергеевич, P3209, var12654
+    </header>
+
+    <table class="main-table">
+        <tr>
+            <td>
+                <canvas id="graph" width="400" height="400"></canvas>
+            </td>
+            <td>
+                <form id="point-form">
+                    <div>
+                        <p>Введите X:</p>
+                        <button type="button" class="x-button" id="x1" value="-2">-2</button>
+                        <button type="button" class="x-button" id="x2" value="-1.5">-1.5</button>
+                        <button type="button" class="x-button" id="x3" value="-1">-1</button>
+                        <button type="button" class="x-button" id="x4" value="-0.5">-0.5</button>
+                        <button type="button" class="x-button" id="x5" value="0">0</button>
+                        <button type="button" class="x-button" id="x6" value="0.5">0.5</button>
+                        <button type="button" class="x-button" id="x7" value="1">1</button>
+                        <button type="button" class="x-button" id="x8" value="1.5">1.5</button>
+                        <button type="button" class="x-button" id="x9" value="2">2</button>
+                    </div>
+
+                    <p><label for="y-input">Введите Y: (от -3 до 5)</label></p>
+                    <input id="y-input" type="text">
+
+                    <div>
+                        <p>Введите R:</p>
+                        <input type="radio" id="r1" name="r" value="1">
+                        <label for="r1">1</label>
+                        <input type="radio" id="r2" name="r" value="2">
+                        <label for="r2">2</label>
+                        <input type="radio" id="r3" name="r" value="3">
+                        <label for="r3">3</label>
+                        <input type="radio" id="r4" name="r" value="4">
+                        <label for="r4">4</label>
+                        <input type="radio" id="r5" name="r" value="5">
+                        <label for="r5">5</label>
+                    </div>
+
+                    <button type="submit">Проверить</button>
+                    <p id="error"></p>
+                </form>
+            </td>
+        </tr>
+    </table>
+
+    <table id="result-table">
+        <thead>
+            <tr>
+                <th>X</th>
+                <th>Y</th>
+                <th>R</th>
+                <th>Результат</th>
+                <th>Время</th>
+            </tr>
+        </thead>
+        <tbody id="result-body"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

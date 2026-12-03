@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: white;
+    color: black;
+}
+
+header {
+    font-family: Georgia, "Times New Roman", serif;
+    color: darkblue;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+header::after {
+    content: "";
+    display: block;
+    border-bottom: 1px solid lightgray;
+    margin-top: 10px;
+}
+
+.main-table {
+    border-collapse: collapse;
+}
+
+.main-table td {
+    padding: 15px;
+    vertical-align: top;
+}
+
+#graph {
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    background-color: white;
+}
+
+form {
+    font-family: inherit;
+}
+
+form p {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input {
+    margin: 5px;
+    font-family: inherit;
+}
+
+#y-input {
+    padding: 10px 10px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    background-color: white;
+    font-size: 15px;
+}
+
+#y-input:focus {
+    outline: none;
+    border-color: #4479be;
+}
+
+input[type="radio"] {
+    accent-color: #356fb7;
+    cursor: pointer;
+}
+
+button {
+    padding: 10px 15px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+.x-button {
+    font-size: 15px;
+    margin: 5px;
+    padding: 5px 10px;
+}
+
+.x-button:hover {
+    background-color: #76acee;
+    border-color: black;
+}
+
+.x-button.selected {
+    background-color: #2280f3;
+    color: white;
+    }
+
+button[type="submit"] {
+    margin-top: 10px;
+    background-color: #2280f3;
+    border-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+button[type="submit"]:hover {
+    background-color: darkblue;
+}
+
+#error {
+    color: red;
+}
+
+#result-table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+#result-table th,
+#result-table td {
+    border: 1px solid lightgray;
+    padding: 10px 15px;
+    text-align: center;
+}
